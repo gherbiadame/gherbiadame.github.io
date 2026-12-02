@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Scratch Primaire — Parcours & Suivi Parents</title>
+  <link rel="stylesheet" href="../style.css" />
+  <style>
+    .level-box {
+      background: var(--card);
+      border: 1px solid #334155;
+      border-radius: 12px;
+      padding: 1.5rem;
+      margin-bottom: 1.5rem;
+    }
+    .parent-box {
+      margin-top: 1rem;
+      padding: 1rem;
+      border-radius: 8px;
+      background: rgba(56, 189, 248, 0.08);
+      border-left: 3px solid var(--accent);
+    }
+    .check-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.6rem;
+      margin: 0.55rem 0;
+      cursor: pointer;
+    }
+    .check-item input {
+      margin-top: 0.25rem;
+      width: 18px;
+      height: 18px;
+    }
+    .progress-bar-wrap {
+      background: #1e293b;
+      border: 1px solid #334155;
+      border-radius: 999px;
+      height: 16px;
+      overflow: hidden;
+      margin: 0.75rem 0 1rem;
+    }
+    .progress-bar-fill {
+      background: var(--accent);
+      height: 100%;
+      width: 0%;
+      transition: width 0.25s ease;
+    }
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-top: 1rem;
+    }
+    .btn-small {
+      background: var(--card);
+      color: var(--text);
+      border: 1px solid #475569;
+      padding: 0.45rem 0.9rem;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="../index.html">← Accueil</a>
+      <div>
+        <a href="../cours/scratch.html">Cours Scratch</a>
+        <a href="#suivi-parents">Suivi parents</a>
+      </div>
+    </nav>
+    <span class="tag">Projet — Primaire / Élémentaire</span>
+    <h1>Apprendre Scratch pas à pas</h1>
+    <p>Un parcours en 4 niveaux pour créer en autonomie sur Scratch, avec un bilan clair pour les parents.</p>
+  </header>
+
+  <main>
+    <section class="level-box">
+      <span class="tag">Niveau 1</span>
+      <h2>Faire bouger, parler et jouer un son</h2>
+      <p><strong>Objectif :</strong> démarrer un programme avec le drapeau vert, déplacer un lutin, afficher un message et déclencher un son.</p>
+      <p><strong>Blocs utiles :</strong> <em>quand le drapeau vert est cliqué</em>, <em>avancer de 10 pas</em>, <em>dire Bonjour ! pendant 2 secondes</em>, <em>jouer le son</em>.</p>
+      <p><strong>À toi de jouer :</strong> fais avancer ton lutin quand tu appuies sur la touche flèche droite et fais-le dire une phrase quand tu cliques dessus.</p>
+      <div class="parent-box">
+        <strong>Check-in parent :</strong> demande à ton enfant de lancer son projet et de t'expliquer quel bloc déclenche l'action.
+      </div>
+    </section>
+
+    <section class="level-box">
+      <span class="tag">Niveau 2</span>
+      <h2>Répéter et prendre des décisions</h2>
+      <p><strong>Objectif :</strong> utiliser une boucle pour éviter de répéter les mêmes blocs et une condition pour réagir à une situation.</p>
+      <p><strong>Blocs utiles :</strong> <em>répéter indéfiniment</em>, <em>répéter 10 fois</em>, <em>si ... alors</em>, <em>rebondir si le bord est atteint</em>.</p>
+      <p><strong>À toi de jouer :</strong> fais patrouiller ton lutin d'un côté à l'autre de l'écran en rebondissant sur les bords, et change son costume quand il touche un autre lutin.</p>
+      <div class="parent-box">
+        <strong>Check-in parent :</strong> ton enfant doit pouvoir montrer où une boucle répète une action et expliquer la condition « si ».
+      </div>
+    </section>
+
+    <section class="level-box">
+      <span class="tag">Niveau 3</span>
+      <h2>Compter avec une variable et changer de décor</h2>
+      <p><strong>Objectif :</strong> mémoriser un score ou un compteur et faire évoluer la scène.</p>
+      <p><strong>Blocs utiles :</strong> <em>créer une variable</em>, <em>mettre Score à 0</em>, <em>ajouter 1 à Score</em>, <em>basculer sur l'arrière-plan</em>.</p>
+      <p><strong>À toi de jouer :</strong> crée une variable <strong>Score</strong> qui démarre à 0 au drapeau vert et augmente de 1 chaque fois que le lutin attrape une cible.</p>
+      <div class="parent-box">
+        <strong>Check-in parent :</strong> vérifie que le score revient bien à 0 au début de la partie et augmente uniquement quand la bonne action se produit.
+      </div>
+    </section>
+
+    <section class="level-box">
+      <span class="tag">Niveau 4</span>
+      <h2>Créer un mini-projet complet</h2>
+      <p><strong>Objectif :</strong> assembler mouvement, boucle, condition, variable et décor dans un mini-jeu ou une histoire interactive.</p>
+      <p><strong>À toi de jouer :</strong> réalise un jeu « attrape-objet » ou une petite histoire à choix avec un début clair, une règle du jeu et un message de fin.</p>
+      <div class="parent-box">
+        <strong>Check-in parent :</strong> l'enfant présente son projet complet, explique ce qui a été difficile et comment il a corrigé un bug.
+      </div>
+    </section>
+
+    <section id="suivi-parents" class="level-box">
+      <span class="tag">Espace Parents</span>
+      <h2>Carnet de progression Scratch</h2>
+      <p>Les cases cochées sont enregistrées automatiquement dans ce navigateur sur cet appareil.</p>
+      <p><strong>Progression actuelle :</strong> <span id="progress-text">0 / 8 compétences validées (0 %)</span></p>
+      <div class="progress-bar-wrap">
+        <div id="progress-bar" class="progress-bar-fill"></div>
+      </div>
+
+      <label class="check-item"><input type="checkbox" data-skill="1" /> <span><strong>Niv. 1 :</strong> Sait lancer un script (drapeau vert ou touche) et faire parler/bouger un lutin.</span></label>
+      <label class="check-item"><input type="checkbox" data-skill="2" /> <span><strong>Niv. 1 :</strong> Sait ajouter et déclencher un son ou un effet simple.</span></label>
+      <label class="check-item"><input type="checkbox" data-skill="3" /> <span><strong>Niv. 2 :</strong> Sait utiliser une boucle (<em>répéter</em> / <em>répéter indéfiniment</em>) au lieu de copier-coller des blocs.</span></label>
+      <label class="check-item"><input type="checkbox" data-skill="4" /> <span><strong>Niv. 2 :</strong> Sait utiliser une condition (<em>si ... alors</em>) et faire rebondir un lutin.</span></label>
+      <label class="check-item"><input type="checkbox" data-skill="5" /> <span><strong>Niv. 3 :</strong> Sait créer une variable (ex. <em>Score</em>), l'initialiser et la faire évoluer.</span></label>
+      <label class="check-item"><input type="checkbox" data-skill="6" /> <span><strong>Niv. 3 :</strong> Sait changer de costume ou d'arrière-plan selon l'action.</span></label>
+      <label class="check-item"><input type="checkbox" data-skill="7" /> <span><strong>Niv. 4 :</strong> A construit un mini-jeu ou une histoire interactive de A à Z.</span></label>
+      <label class="check-item"><input type="checkbox" data-skill="8" /> <span><strong>Niv. 4 :</strong> Sait repérer et corriger un petit bug et expliquer son projet à un adulte.</span></label>
+
+      <div class="btn-row">
+        <button type="button" class="btn-small" onclick="window.print()">Imprimer / Enregistrer en PDF</button>
+        <button type="button" class="btn-small" id="reset-btn">Réinitialiser les cases</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Projet Scratch Primaire — Site statique gratuit hébergé sur GitHub Pages.</p>
+  </footer>
+
+  <script>
+    const STORAGE_KEY = "scratch_primaire_progression_v1";
+    const boxes = Array.from(document.querySelectorAll('input[type="checkbox"][data-skill]'));
+    const progressText = document.getElementById("progress-text");
+    const progressBar = document.getElementById("progress-bar");
+    const resetBtn = document.getElementById("reset-btn");
+
+    function updateUI() {
+      const checkedCount = boxes.filter((b) => b.checked).length;
+      const total = boxes.length;
+      const pct = total ? Math.round((checkedCount / total) * 100) : 0;
+      progressText.textContent = `${checkedCount} / ${total} compétences validées (${pct} %)`;
+      progressBar.style.width = `${pct}%`;
+    }
+
+    function saveState() {
+      const state = boxes.filter((b) => b.checked).map((b) => b.dataset.skill);
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      updateUI();
+    }
+
+    const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]");
+    boxes.forEach((box) => {
+      if (saved.includes(box.dataset.skill)) {
+        box.checked = true;
+      }
+      box.addEventListener("change", saveState);
+    });
+
+    resetBtn.addEventListener("click", () => {
+      boxes.forEach((box) => {
+        box.checked = false;
+      });
+      localStorage.removeItem(STORAGE_KEY);
+      updateUI();
+    });
+
+    updateUI();
+  </script>
+</body>
+</html>

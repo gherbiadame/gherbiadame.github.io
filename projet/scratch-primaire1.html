@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Scratch Primaire — Support de Cours en Direct</title>
+  <link rel="stylesheet" href="../style.css" />
+  <style>
+    .seance-box {
+      background: var(--card);
+      border: 1px solid #334155;
+      border-radius: 12px;
+      padding: 1.5rem;
+      margin-bottom: 1.5rem;
+    }
+    .seance-box h3 {
+      margin-top: 1.1rem;
+      margin-bottom: 0.45rem;
+    }
+    .seance-box ol,
+    .seance-box ul {
+      margin-top: 0.3rem;
+      padding-left: 1.35rem;
+    }
+    .seance-box li {
+      margin-bottom: 0.45rem;
+    }
+    .bug-box {
+      margin-top: 1rem;
+      padding: 1rem;
+      border-radius: 8px;
+      background: rgba(56, 189, 248, 0.08);
+      border-left: 3px solid var(--accent);
+    }
+    .defi-express {
+      color: var(--accent);
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="../index.html">← Accueil</a>
+      <div>
+        <a href="../cours/scratch.html">Cours Scratch</a>
+        <a href="#seance-1">Séances</a>
+      </div>
+    </nav>
+    <span class="tag">Support de cours en direct • Primaire / Élémentaire</span>
+    <h1>Scratch — Atelier ludique pas à pas</h1>
+    <p>Fil conducteur des séances en direct : démonstrations courtes, défis express et bugs mystères pour animer la classe.</p>
+  </header>
+
+  <main>
+    <section id="seance-1" class="seance-box">
+      <span class="tag">Séance 1 • Mouvement, parole & son</span>
+      <h2>Faire réagir son personnage</h2>
+      <p><strong>Question d'ouverture :</strong> comment faire démarrer un programme quand on clique sur le drapeau vert ?</p>
+
+      <h3>Étapes en direct</h3>
+      <ol>
+        <li><strong>Départ :</strong> glisser <em>quand le drapeau vert est cliqué</em> (<em>Événements</em>).</li>
+        <li><strong>Parole :</strong> accrocher <em>dire Bonjour ! pendant 2 secondes</em> (<em>Apparence</em>) et changer le texte.</li>
+        <li><strong>Son :</strong> ajouter <em>jouer le son ... jusqu'au bout</em> (<em>Son</em>).</li>
+        <li><strong>Clavier :</strong> créer un second petit script avec <em>quand la touche flèche droite est pressée</em> + <em>avancer de 10 pas</em> (<em>Mouvement</em>).</li>
+      </ol>
+
+      <h3>Défis élèves</h3>
+      <ul>
+        <li><strong>Défi de base :</strong> faire parler le lutin, jouer un son et avancer vers la droite.</li>
+        <li><span class="defi-express">Défi express :</span> faire reculer avec la flèche gauche (<em>avancer de -10 pas</em>) et changer de costume.</li>
+      </ul>
+
+      <div class="bug-box">
+        <strong>Bug mystère :</strong> si on met <em>avancer de 1000 pas</em> d'un coup, que va-t-il se passer ? Comment ramener le lutin au centre ?
+      </div>
+    </section>
+
+    <section id="seance-2" class="seance-box">
+      <span class="tag">Séance 2 • Boucles & conditions</span>
+      <h2>Répéter et prendre des décisions</h2>
+      <p><strong>Question d'ouverture :</strong> si on veut qu'un lutin avance en continu sans empiler 50 blocs, quel bloc utiliser ?</p>
+
+      <h3>Étapes en direct</h3>
+      <ol>
+        <li><strong>Boucle :</strong> glisser <em>répéter indéfiniment</em> (<em>Contrôle</em>) et y placer <em>avancer de 10 pas</em>.</li>
+        <li><strong>Bord de l'écran :</strong> ajouter <em>rebondir si le bord est atteint</em> (<em>Mouvement</em>) dans la boucle.</li>
+        <li><strong>Condition :</strong> glisser <em>si ... alors</em> (<em>Contrôle</em>) et tester <em>touche le pointeur de souris ?</em> ou la touche d'un autre lutin (<em>Capteurs</em>).</li>
+        <li><strong>Réaction :</strong> dans le <em>si</em>, changer de costume ou jouer un son.</li>
+      </ol>
+
+      <h3>Défis élèves</h3>
+      <ul>
+        <li><strong>Défi de base :</strong> faire patrouiller un lutin de gauche à droite en rebondissant sur les bords.</li>
+        <li><span class="defi-express">Défi express :</span> faire changer la couleur ou le costume quand il touche un autre lutin.</li>
+      </ul>
+
+      <div class="bug-box">
+        <strong>Bug mystère :</strong> pourquoi un lutin collé au bord gauche ou droit peut-il « vibrer » ou sembler bloqué ? Que vérifier sur son sens de rotation ?
+      </div>
+    </section>
+
+    <section id="seance-3" class="seance-box">
+      <span class="tag">Séance 3 • Variables & décors</span>
+      <h2>Compter un score et faire évoluer la scène</h2>
+      <p><strong>Question d'ouverture :</strong> comment l'ordinateur peut-il se souvenir du nombre de points gagnés ?</p>
+
+      <h3>Étapes en direct</h3>
+      <ol>
+        <li><strong>Créer la variable :</strong> aller dans <em>Variables</em> → <em>Créer une variable</em> → nommer <em>Score</em>.</li>
+        <li><strong>Remise à zéro :</strong> au <em>quand le drapeau vert est cliqué</em>, placer <em>mettre Score à 0</em>.</li>
+        <li><strong>Ajouter des points :</strong> quand la cible est touchée, placer <em>ajouter 1 à Score</em>.</li>
+        <li><strong>Décor :</strong> utiliser <em>basculer sur l'arrière-plan</em> (<em>Apparence</em>) pour changer d'ambiance.</li>
+      </ol>
+
+      <h3>Défis élèves</h3>
+      <ul>
+        <li><strong>Défi de base :</strong> créer une variable <em>Score</em> qui démarre à 0 et monte de 1 quand on attrape une cible.</li>
+        <li><span class="defi-express">Défi express :</span> changer l'arrière-plan quand le score atteint 5 points.</li>
+      </ul>
+
+      <div class="bug-box">
+        <strong>Bug mystère :</strong> le score reste à 12 quand on relance une nouvelle partie avec le drapeau vert. Quel bloc a été oublié ?
+      </div>
+    </section>
+
+    <section id="seance-4" class="seance-box">
+      <span class="tag">Séance 4 • Projet complet</span>
+      <h2>Créer un mini-jeu ou une histoire interactive</h2>
+      <p><strong>Question d'ouverture :</strong> de quoi a besoin un bon mini-jeu pour être compréhensible dès les 3 premières secondes ?</p>
+
+      <h3>Étapes en direct</h3>
+      <ol>
+        <li><strong>Choisir le format :</strong> mini-jeu « attrape-objet » ou petite histoire à choix avec 2 ou 3 lutins.</li>
+        <li><strong>Initialiser :</strong> placer le personnage au départ, remettre les variables à 0 et choisir le décor de début.</li>
+        <li><strong>Assembler les mécaniques :</strong> combiner mouvement, boucle, condition et score/changement de décor.</li>
+        <li><strong>Tester et débugger :</strong> tester la partie du début à la fin et corriger au moins un bug trouvé en jouant.</li>
+      </ol>
+
+      <h3>Défis élèves</h3>
+      <ul>
+        <li><strong>Défi de base :</strong> réaliser un mini-jeu jouable avec un début, une action principale et un score ou une fin.</li>
+        <li><span class="defi-express">Défi express :</span> ajouter un chronomètre, un message de victoire ou un son de fin.</li>
+      </ul>
+
+      <div class="bug-box">
+        <strong>Mini-bilan oral en fin de séance :</strong> demander à 2 ou 3 élèves de montrer leur projet et d'expliquer un bug qu'ils ont corrigé.
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Support de cours Scratch — Site statique gratuit hébergé sur GitHub Pages.</p>
+  </footer>
+</body>
+</html>
